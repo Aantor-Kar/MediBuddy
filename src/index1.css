@@ -1,0 +1,96 @@
+@import "tailwindcss";
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: white;
+}
+.header1{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    background-color: #174643;
+    color: beige;
+    align-content: center;
+    align-items: center;
+    width: 100%;
+    background-image: linear-gradient(rgba(26,80,76,1), rgba(26,80,76,1)), url("/back5.png");
+    background-size: fill;
+    background-blend-mode: overlay;
+    background-position: center;
+}
+.brand1{
+    display: flex;
+    align-items: center;
+    color: #34d36c;
+    text-align: left;
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: 34px;
+    gap: 10px;
+    text-shadow: 2px 2px 4px #000, 0 2px 8px rgba(0,0,0,0.25);
+    letter-spacing: 2px;
+    filter: brightness(1);
+    transition: text-shadow 0.2s, filter 0.2s;
+}
+.chatbot{
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    height: 70vh;
+    max-height: 70vh;
+    overflow-y: scroll;
+}
+.chat-form{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+}
+.input{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 500px;
+    margin-right: 10px;
+    border: 2px solid;
+    border-color: black;
+}
+.send{
+    background-color: #1A504C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 10px;
+    cursor: pointer;
+    border: 2px solid;
+    border-color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+.send:hover{
+    background-color: #28a745;
+}
+.input:focus, .send:focus{
+    outline: none;
+    border-color: #34d36c;
+    box-shadow: 0 0 5px rgba(52, 211, 108, 0.5);
+}
+.input-area{
+    position: fixed;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-top: 1px solid #eee;
+}
+.badge1{
+    filter: drop-shadow(4px 4px 4px #000);
+}

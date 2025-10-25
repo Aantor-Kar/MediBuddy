@@ -1,0 +1,39 @@
+.card1{
+    height: 25vh;
+    width: 25%;
+    margin: 10px;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.title{
+    margin-left: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    text-align: left;
+}
+.title:hover{
+    color: #2F6E6B;
+    text-decoration: underline;
+}
+.content  {
+    margin: 10px;
+    /* opacity: 0.7; */
+    font-size: 16px;
+    color: black;
+}
+img{
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+}

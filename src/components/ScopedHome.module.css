@@ -1,0 +1,5 @@
+.header, .main, .cards, .brand, .badge, .img1, .picture, .img2, .text, .dataLayer, .connect, .illustration, .slideButton, .but1, .but2, .bod {
+  all: initial;
+}
+
+/* You can add more specific scoping rules here if needed */

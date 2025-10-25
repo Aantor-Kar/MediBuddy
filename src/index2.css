@@ -1,0 +1,58 @@
+.brand2{
+    display: flex;
+    align-items: center;
+    color: #121212;
+    text-align: left;
+    margin-left: 10px;
+    font-weight: bold;
+    font-size: 34px;
+    gap: 10px;
+    margin-top: 0;
+    padding-top: 5px;
+    text-shadow: 2px 2px 4px rgb(185, 184, 184), 0 2px 8px rgb(185, 184, 184);
+    letter-spacing: 2px;
+    filter: brightness(1);
+    transition: text-shadow 0.2s, filter 0.2s;
+}
+.header2{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 55px;
+    color: beige;
+    align-content: center;
+    align-items: center;
+    width: 100%;
+    background-image: url("/psychoback4.jpeg");
+    background-size: fill;
+    background-blend-mode: overlay;
+    background-position: center;
+}
+.badge2{
+    filter: drop-shadow(0 0 0 black) drop-shadow(0 0 2px black) drop-shadow(0 0 2px black);
+}
+.main1{
+    display: flex;
+    background-color: #1c5760;
+    width: 100%;
+    justify-content: space-between;
+}
+.x2{
+    color: beige;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.x4{
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    opacity: 0.7;
+    font-weight: bold;
+}
+.video-container {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 20px;
+    background-color: #f0f0f0;
+}

@@ -1,0 +1,5 @@
+.header1, .brand1, .badge1, .chatbot, .chat-form, .input-area, .input, .send {
+  all: initial;
+}
+
+/* You can add more specific scoping rules here if needed */
